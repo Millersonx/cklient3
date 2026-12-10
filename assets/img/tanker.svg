@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t-title">
+  <title id="t-title">Иллюстрация топливозаправщика</title>
+  <defs>
+    <style>
+      .body { fill: #2b3138; }
+      .body-light { fill: #3c444c; }
+      .metal { fill: #dcdad4; }
+      .accent { fill: #c62828; }
+      .line { fill: none; stroke: #1d2228; stroke-width: 3; stroke-linejoin: round; }
+      .glass { fill: #aeb6bd; }
+      .label { fill: #fff; font: 700 17px Manrope, Arial, sans-serif; letter-spacing: .08em; }
+    </style>
+  </defs>
+
+  <!-- фон / дорога -->
+  <rect width="640" height="360" fill="#ebe9e3"/>
+  <path d="M0 306 H640" stroke="#cfccc4" stroke-width="2"/>
+  <path d="M0 330 H640" stroke="#d8d5ce" stroke-width="1" stroke-dasharray="22 18"/>
+
+  <!-- рама -->
+  <path class="body" d="M118 254 H562 V274 H118 Z"/>
+  <path class="body-light" d="M150 274 H530 L516 286 H164 Z"/>
+
+  <!-- цистерна -->
+  <rect x="178" y="132" width="264" height="122" rx="58" class="metal"/>
+  <path d="M236 132 V254" stroke="#c3c0b8" stroke-width="2"/>
+  <path d="M384 132 V254" stroke="#c3c0b8" stroke-width="2"/>
+  <rect x="236" y="180" width="148" height="26" class="accent"/>
+  <text x="310" y="199" class="label" text-anchor="middle">ДТ</text>
+  <path d="M178 160 H442" stroke="#f5f4f0" stroke-width="3" opacity=".7"/>
+  <path d="M178 226 H442" stroke="#c3c0b8" stroke-width="2"/>
+
+  <!-- горловина и клапан -->
+  <path class="body-light" d="M276 118 H344 V132 H276 Z"/>
+  <rect x="288" y="108" width="44" height="10" rx="3" class="body"/>
+  <circle cx="326" cy="258" r="9" class="body"/>
+
+  <!-- кабина -->
+  <path class="body" d="M452 254 V174 L478 154 H544 V254 Z"/>
+  <path class="glass" d="M486 166 H534 V196 H478 Z"/>
+  <path d="M486 166 H534 V196 H478 Z" class="line"/>
+  <path class="metal" d="M452 236 H560 V254 H452 Z"/>
+  <path class="accent" d="M452 226 H560 V236 H452 Z"/>
+  <rect x="546" y="238" width="22" height="10" rx="3" fill="#f0ede4"/>
+
+  <!-- колёса -->
+  <g>
+    <circle cx="182" cy="284" r="34" class="body"/>
+    <circle cx="182" cy="284" r="15" class="metal"/>
+    <circle cx="182" cy="284" r="6" class="body"/>
+    <circle cx="486" cy="284" r="34" class="body"/>
+    <circle cx="486" cy="284" r="15" class="metal"/>
+    <circle cx="486" cy="284" r="6" class="body"/>
+  </g>
+
+  <!-- шланг -->
+  <path d="M436 258 C470 270 500 268 528 254" fill="none" stroke="#1d2228" stroke-width="5" stroke-linecap="round"/>
+</svg>
